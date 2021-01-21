@@ -17,7 +17,7 @@ For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker
     "x": 20,
     "y": 20,
     "fontSize": 18,                     # Controls font size in pixels
-    "font": "Calligraffitti-Regular",   # Controls font family
+    "font": "Calligraffitti-Regular",   # Controls font family (please use the predefined fonts)
     "color": "mediumvioletred"          # Controls font color (please use the predefined colors)
   },
 
