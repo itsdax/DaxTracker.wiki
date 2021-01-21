@@ -10,11 +10,25 @@ For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker
 
 
 ```
-{
-  "x": 50, 
-  "y": 50,
-  "fontSize": 24,                     # Controls Font Size
-  "font": "Roboto-Italic[wdth,wght]", # Controls Font
-  "color": "black"                    # Controls color
-}
+[
+  {
+    "activityName": "iron ore",         # The resource tracked you want to display
+    "x": 20,
+    "y": 20,
+    "fontSize": 18,                     # Controls font size in pixels
+    "font": "Calligraffitti-Regular",   # Controls font family
+    "color": "mediumvioletred"          # Controls font color (please use the predefined colors)
+  },
+
+  ... # More resources, however much you want
+
+  {
+    "activityName": "Strength EXP",
+    "x": 50,
+    "y": 50,
+    "fontSize": 14,
+    "font": "Roboto[wdth,wght]",
+    "color": "orchid"
+  }
+]
 ```
