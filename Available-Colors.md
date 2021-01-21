@@ -1,4 +1,4 @@
-List of colors are available:
+List of colors available:
 
 ```
 "aliceblue":            color.RGBA{0xf0, 0xf8, 0xff, 0xff}, // rgb(240, 248, 255)
