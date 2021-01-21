@@ -1,4 +1,4 @@
-This field controls where the `username` field is displayed. 
+This field controls where the `username` field is displayed. For users, this will show their username. For scripters, this will show `All Users` on your signature image.
 
 Coordinate System:
 
