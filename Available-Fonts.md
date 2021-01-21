@@ -1,4 +1,4 @@
-All available fonts
+List of available fonts
 
 ```
 ABeeZee-Italic
