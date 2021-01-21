@@ -9,8 +9,8 @@ Coordinate System:
 {
   "x": 50, 
   "y": 50,
-  "fontSize": 24,                     # Controls Font Size
-  "font": "Roboto-Italic[wdth,wght]", # Controls Font
-  "color": "black"                    # Controls color
+  "fontSize": 24,                     # Controls font size in pixels
+  "font": "Roboto-Italic[wdth,wght]", # Controls font family (please use the predefined fonts)
+  "color": "black"                    # Controls font color (please use the predefined colors)
 }
 ```
