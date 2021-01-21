@@ -6,6 +6,7 @@ Coordinate System:
 
 
 For a list of available colors, click [here](https://github.com/itsdax/DaxTracker/wiki/Available-Colors)
+
 For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker/wiki/Available-Fonts)
 
 
