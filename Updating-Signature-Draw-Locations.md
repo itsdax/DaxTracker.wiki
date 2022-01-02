@@ -19,7 +19,7 @@ For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker
     "fontSize": 18,                     # Controls font size in pixels
     "font": "Calligraffitti-Regular",   # Controls font family (please use the predefined fonts)
     "color": "mediumvioletred"          # Controls font color (please use the predefined colors)
-    "format": "time_short"
+    "format": "numbers_k"              # Controls how numbers are displayed (please use the predefined formats)
   },
 
   ... # More resources, however much you want
@@ -34,13 +34,13 @@ For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker
     "format": "numbers_k"
   }
   {
-    "activityName": "Strength EXP",
-    "x": 50,
-    "y": 50,
+    "activityName": "Runtime",
+    "x": 70,
+    "y": 60,
     "fontSize": 14,
     "font": "Roboto[wdth,wght]",
     "color": "orchid"
-    "format": "numbers_k"
+    "format": "time_short"
   }
 ]
 ```
