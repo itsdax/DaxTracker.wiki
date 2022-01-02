@@ -8,4 +8,5 @@ IMPORTANT: Time assumes the input is always in SECONDS
 
 	NUMBER_THOUSANDS_FORMAT NumberFormat = "numbers_k" // 123456 => 123.4k
 	NUMBER_MILLIONS_FORMAT  NumberFormat = "numbers_m" // 1234567 => 1.2m
+	AUTO_FORMAT             NumberFormat = "auto"      // Auto formats numbers. >=1M uses 'm', and use 'k' otherwise
 ```
