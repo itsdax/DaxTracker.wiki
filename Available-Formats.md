@@ -1,5 +1,7 @@
 List of available Number Formats.
 
+IMPORTANT: Time assumes the input is always in SECONDS
+
 ```
 	TIME_SHORT_FORMAT NumberFormat = "time_short" // 10y 20d 12h 12m
 	TIME_LONG_FORMAT  NumberFormat = "time_long"  // 10 Years 20 Days 12 Hours 12 Minutes
