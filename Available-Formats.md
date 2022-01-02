@@ -1,4 +1,4 @@
-This is the list of formats for numbers.
+List of available Number Formats.
 
 ```
 	TIME_SHORT_FORMAT NumberFormat = "time_short" // 10y 20d 12h 12m
