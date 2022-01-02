@@ -9,6 +9,7 @@ For a list of available colors, click [here](https://github.com/itsdax/DaxTracke
 
 For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker/wiki/Available-Fonts)
 
+For a list of available number formats, click [here](https://github.com/itsdax/DaxTracker/wiki/Available-Formats)
 
 ```
 [
@@ -19,7 +20,7 @@ For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker
     "fontSize": 18,                     # Controls font size in pixels
     "font": "Calligraffitti-Regular",   # Controls font family (please use the predefined fonts)
     "color": "mediumvioletred"          # Controls font color (please use the predefined colors)
-    "format": "numbers_k"              # Controls how numbers are displayed (please use the predefined formats)
+    "format": "numbers_k"               # Controls how numbers are displayed (please use the predefined formats)
   },
 
   ... # More resources, however much you want
