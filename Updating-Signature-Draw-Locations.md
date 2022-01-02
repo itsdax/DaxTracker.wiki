@@ -19,6 +19,7 @@ For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker
     "fontSize": 18,                     # Controls font size in pixels
     "font": "Calligraffitti-Regular",   # Controls font family (please use the predefined fonts)
     "color": "mediumvioletred"          # Controls font color (please use the predefined colors)
+    "format": "time_short"
   },
 
   ... # More resources, however much you want
@@ -30,6 +31,16 @@ For a list of available fonts, click [here](https://github.com/itsdax/DaxTracker
     "fontSize": 14,
     "font": "Roboto[wdth,wght]",
     "color": "orchid"
+    "format": "numbers_k"
+  }
+  {
+    "activityName": "Strength EXP",
+    "x": 50,
+    "y": 50,
+    "fontSize": 14,
+    "font": "Roboto[wdth,wght]",
+    "color": "orchid"
+    "format": "numbers_k"
   }
 ]
 ```
